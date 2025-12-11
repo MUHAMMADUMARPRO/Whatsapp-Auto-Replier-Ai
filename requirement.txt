@@ -1,0 +1,12 @@
+pyautogui
+pyperclip
+openai
+pillow
+pytweening
+python3-xlib; platform_system=="Linux"
+pyobjc-framework-Quartz; platform_system=="Darwin"
+pynput
+SpeechRecognition
+gTTS
+pygame
+requests
